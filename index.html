@@ -1,67 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arun Kumar, web developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
 </head>
-
-<body class="container">
-    <header class="head">
-        <div>
-            <a href="" class="logo">Arun</a>
-        </div>
-
-        <div>
-            <nav class="navbar">
-                <a href="">Home</a>
-                <a href="">Service</a>
-                <a href="">Workmanship</a>
-                <a href="">AboutUs</a>
-            </nav>
-        </div>
-
-        <div class="toggle-icon">
-           <a href="#"><i class='bx bx-moon'></i></a> 
-        </div>
-    </header>
-    <main>
-        <section class="sec1">
-            <div class="des">
-                <div class="home-content">
-                    <h3>Hello, It's Me</h3>
-                    <h1>Arun Kumar</h1>
-                    <h3>And I'm a <span>Web developer</span></h3>
-                    <p>
-                        As a skilled web developer, I specialize in creating responsive, user-friendly websites. I am seeking opportunities to collaborate on challenging projects that push the boundaries of web technology, leveraging my expertise to deliver innovative and efficient solutions.
-                    </p>
-                    <div class="social-media">
-                        <a href="#"><i class='bx bxl-facebook'></i></a>
-                        <a href="#"><i class='bx bxl-instagram-alt'></i></a>
-                        <a href="#"><i class='bx bxl-github'></i></a>
-                        <a href="#"><i class='bx bxl-linkedin'></i></a>
-                    </div>
-
-                    <button id="downloadbtn" class="btn">Download CV</button>
-                </div>
-            </div>
-
-            <div class="protimg">
-                <div class="home-img">
-
-                </div>
-            </div>
-        </section>
-        <footer>
-
-        </footer>
-    </main>
+<body>
+<header>
+  <a href="#home" class="logo">Arun</a>
+  <nav>
+    <a href="#home">Home</a><a href="#service">Service</a><a href="#work">Workmanship</a><a href="#about">About us</a>
+  </nav>
+  <button id="theme" aria-label="Switch light or dark mode"><i class="bx bx-moon"></i></button>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <h3>Hello, it’s me</h3>
+      <h1>Arun Kumar</h1>
+      <h3>And I’m a <span>web developer</span></h3>
+      <p>I build responsive, user-friendly websites, and I’m looking for challenging projects to work on together.</p>
+      <div class="social">
+        <a href="https://github.com/jack09378" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <!-- Add your real profile links, then remove these comment marks
+        <a href="YOUR_LINKEDIN_URL" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="YOUR_INSTAGRAM_URL" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i></a>
+        -->
+      </div>
+      <a class="btn" href="cv.pdf" download="Arun_Kumar_CV.pdf">Download CV</a>
+    </div>
+    <div class="stage" id="stage" title="Click to scatter the portrait">
+      <div class="portrait">
+        <img src="portrait.png" alt="Illustrated portrait of Arun Kumar">
+      </div>
+      <canvas></canvas>
+    </div>
+  </section>
+  <section id="service">
+    <h2>Service</h2>
+    <p>Responsive websites that are easy to use on phones, tablets and desktops.</p>
+  </section>
+  <section id="work">
+    <h2>Workmanship</h2>
+    <p>My code is public. <a href="https://github.com/jack09378?tab=repositories" target="_blank" rel="noopener">See my projects on GitHub</a>.</p>
+  </section>
+  <section id="about">
+    <h2>About us</h2>
+    <p>I’m Arun Kumar, a web developer who likes projects that push what a website can do.</p>
+  </section>
+</main>
 <script src="app.js"></script>
 </body>
-
 </html>
